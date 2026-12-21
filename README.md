@@ -1,4 +1,4 @@
-# Lector de sensor analógico — Arduino Uno
+# Lector de sensor analógico — Arduino Uno:
 
 ## Descripción
 Proyecto integrador que simula un sensor analógico mediante un potenciómetro. Permite configurar el intervalo de muestreo, ajustar un reloj por software, mostrar lecturas en un LCD 16x2 y guardar registros con hora en la EEPROM interna del Arduino Uno.
